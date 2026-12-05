@@ -1,4 +1,4 @@
-# Image Smoothing and Edge Detection Using OpenCV
+# WORKSHOP 3-Canny Edge Detection
 
 ## Aim
 To write a Python program using OpenCV to read an image and perform Gaussian Blur and Canny Edge Detection to identify edges in the image.
